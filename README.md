@@ -1,20 +1,31 @@
 # 🔐 Password Strength Checker
 
-MY First cybersecurity project built on Ubuntu VM.
+A beginner-friendly cybersecurity project built on **Ubuntu VM** to demonstrate authentication security concepts.
 
-## Features
-- Real-time password strength analysis
-- Checks against real breached passwords (Have I Been Pwned)
+## ✨ Features
+- Real-time password strength scoring (length + complexity)
+- Checks passwords against real-world breaches using Have I Been Pwned API
 - Strong password generator
-- Clean web interface using Streamlit
+- Clean, interactive web interface built with Streamlit
 
-## Skills Demonstrated
-- Password security best practices (OWASP)
-- Input validation and regex
-- API integration for breach checking
-- Python development on Linux/Ubuntu
+## 🛠️ Technologies Used
+- Python 3
+- Streamlit (web UI)
+- Regular Expressions
+- hashlib & requests (for breach checking)
 
-## How to Run
+## 📸 Screenshots
+
+![Weak Password](screenshots/weak.png)
+*Weak password detection*
+
+![Strong Password](screenshots/strong.png)
+*Strong password feedback*
+
+![Password Generator](screenshots/generator.png)
+*Strong password generator*
+
+## 🚀 How to Run Locally
 ```bash
 cd password-strength-checker
 source venv/bin/activate
