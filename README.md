@@ -30,3 +30,4 @@ A beginner-friendly cybersecurity project built on **Ubuntu VM** to demonstrate 
 cd password-strength-checker
 source venv/bin/activate
 streamlit run app.py
+**Live Demo**: [Try the Password Checker](https://young6lack-password-strength-checker-app-zsrqtu.streamlit.app/)
